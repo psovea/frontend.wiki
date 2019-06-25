@@ -6,4 +6,4 @@
 
 4. Now to start the development environment run `npm start` in the repository folder. This will start a local development server on port 8080. The server is capable of _hot reloading_ so making local chances will trigger a reload on the server.
 
-5. To see if the server is working visit [localhost](http://localhost:8080).
+5. To see if the server is working visit [localhost:8080](http://localhost:8080).
