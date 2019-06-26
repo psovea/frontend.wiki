@@ -6,6 +6,7 @@ Given arrays of labels and data displays it in a doughnut chart. The color of th
 ***
 ### Map
 ***
+The map shows a heatmap with the delays of buses, trams and subways. It also shows markers of each station. It's possible to filter on specific transport types or stations, and the time period of which you want to find the delays.
 ### Barchart
 Given labels and data displays it in a barchart.
 ***
