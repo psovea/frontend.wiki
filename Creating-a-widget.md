@@ -5,6 +5,8 @@ Each `Widget` should have a component, which is passed to the `Widget` by a `com
 component={<DoughnutChart metric="district" colors={['#ff6666', '#ff4d4d', '#ff3333', '#ff1a1a', '#ff0000', '#e60000', '#cc0000', '#b30000']} />}
 ```
 
+To be able to update a component, an `update(data, newSettings)` function is needed, with which it can receive its new data. As the component also needs to have access to its settings, the updated settings are also passed to this function.
+
 ## Properties
 | name | type | description |
 | ---- | ---- | ----------- |
