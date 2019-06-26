@@ -27,7 +27,8 @@ The map shows a heatmap with the delays of buses, trams and subways. It also sho
 The Feed component shows a live feed of all incoming delays, where the delay is larger than 3 minutes.
 ***
 ### Table
-There are two table widgets. One table shows the average delay per vehicle per stop and one table shows the total average delay per stop in one line. This will be 
+There are two table widgets. One table shows the average delay per vehicle per stop and one table shows the total average delay per stop in one line.
 | name | type | description |
 | ---- | ---- | ----------- |
+|  a    | b | c |
 ***
