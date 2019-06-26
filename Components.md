@@ -42,7 +42,7 @@ There are two tables in our application. We have one table for average delay per
 
 The tables are created using `react-table`.
 
-[react-table](https://www.npmjs.com/package/react-table)
+*[react-table](https://www.npmjs.com/package/react-table)
 
 | name | type | description |
 | ---- | ---- | ----------- |
