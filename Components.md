@@ -2,7 +2,6 @@
 
 ***
 ### Doughnut chart
-## Properties
 | name | type | description |
 | ---- | ---- | ----------- |
 | `labels` | [string] | The labels of the data, provided by widget | 
@@ -11,7 +10,15 @@
 | `hoverBackgroundColor` | [color] | The colors of the doughnut chart pieces when hovered over. |
 ***
 ### Bar chart
-Works the same as the doughnut chart. Only the data is displayed with a bar chart except with a doughnut chart.
+| name | type | description |
+| ---- | ---- | ----------- |
+| `labels` | [string] | The labels of the data, provided by widget | 
+| `data` | [int] | The data shown in the chart, also provided by widget. data and labels should be of the same size. |
+| `backgroundColor` | color | The color of the bar. |
+| `borderColor` | color | The color of the bar border. |
+| `borderWidth` | int | The width of the bar border. |
+| `hoverBackgroundColor` | color | The color of the bar when hovered over. |
+| `hoverBorderColor` | color | The color of the bar border when hovered over. |
 ***
 ### Map
 The map shows a heatmap with the delays of buses, trams and subways. It also shows markers of each station. It's possible to filter on specific transport types or stations, and the time period of which you want to find the delays.
