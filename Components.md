@@ -7,7 +7,7 @@ Given arrays of labels and data displays it in a doughnutchart. The color of the
 ### Map
 ***
 ### Barchart
-Given labels and data displays it in a doughnutchart.
+Given labels and data displays it in a barchart.
 ***
 ### Feed
 ***
