@@ -41,7 +41,7 @@ When adding a settings widget, it is very important to indicate which settings p
   componentId="bar"
   settings={[
     (f) => <Slider onChange={f} min={5} max={21} defaultValue={7}
-                   marks={mergeAll([...Array(22).keys()].filter(x => x >= 5).map(i => ({ [i]: i })))} //{{ 5: "5 dagen", 172800: "2 dagen", 259200: "3 dagen", 345600: "4 dagen", 432000: "5 dagen", 518400: "6 dagen", 604800: "7 dagen"}}
+                   marks={mergeAll([...Array(22).keys()].filter(x => x >= 5).map(i => ({ [i]: i })))}
                    step={null} key='slider' />,
 
     (f) => <Searchbar updater={f} options={["Bus", "Tram", "Metro", "Boot"]} multipleOptions={true} placeholderText={"vervoerstype"} key='search-transport' />,
