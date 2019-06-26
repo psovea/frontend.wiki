@@ -25,8 +25,11 @@ The map shows a heatmap with the delays of buses, trams and subways. It also sho
 
 We have used the following packages for the map:
 [react-leaflet](https://react-leaflet.js.org/)
+
 [react-leaflet-heatmap-layer](https://www.npmjs.com/package/react-leaflet-heatmap-layer)
+
 [react-leaflet-markercluster](https://www.npmjs.com/package/react-leaflet-markercluster)
+
 [react-leaflet-control](https://www.npmjs.com/package/react-leaflet-control)
 
 ***
