@@ -11,7 +11,7 @@ component={<DoughnutChart metric="district" colors={['#ff6666', '#ff4d4d', '#ff3
 | `component` | React component | The component the widget should show | 
 | `title` | String | The title of the widget |
 | `componentID` | String | The id of the component in the HTML, used for styling purposes |
-| `settings` | `[(value -> state) -> settings component]` | List of functions that return a settings component. The given function should be passed to the property of the settings component that handle changes to the state of the settings property. |
+| `settings` | `[(value -> state) -> settings component]` | List of functions that return a settings component. The given function is then given to the property of the settings component that handle value changes in the settings component. |
 | `names` | `{<index>: name:String}` | An object indicating which property the settings at `<index>` component should change. |
 | `defaultSettings` | `{name: Any}` | An object indicating the default settings, explained more thoroughly in the next section |
 | `settingsTitles` | String | The titles of each settings component |
