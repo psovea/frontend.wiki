@@ -44,10 +44,4 @@ The tables are created using `react-table`.
 
  * [react-table](https://www.npmjs.com/package/react-table)
 
-| name | type | description |
-| ---- | ---- | ----------- |
-| `` | [] | T | 
-| `` | [] | T |
-| `` | [] | T |
-| `` | [] | T |
 ***
