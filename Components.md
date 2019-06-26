@@ -38,6 +38,12 @@ We have used the following packages for the map:
 The Feed component shows a live feed of all incoming delays, where the delay is larger than 3 minutes.
 ***
 ### Table
+There are two tables in our application. We have one table for average delay per stop. The array is sorted on highest to lowest delays for a certain time period. The user can filter on period and district but also on how many of the highest delay the user wants to see. The second table shows average delay per line per stop. It has almost the same setting options as the first table but can also filter on transporttype. 
+
+The tables are created using `react-table`.
+
+[react-table](https://www.npmjs.com/package/react-table)
+
 | name | type | description |
 | ---- | ---- | ----------- |
 | `` | [] | T | 
