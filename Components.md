@@ -24,6 +24,7 @@
 The map shows a heatmap with the delays of buses, trams and subways. It also shows markers of each station. It's possible to filter on specific transport types or stations, and the time period of which you want to find the delays.
 ***
 ### Feed
+The Feed component shows a live feed of all incoming delays, where the delay is larger than 3 minutes.
 ***
 ### Table
 ***
