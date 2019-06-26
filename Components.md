@@ -24,13 +24,14 @@
 The map shows a heatmap with the delays of buses, trams and subways. It also shows markers of each station. It's possible to filter on specific transport types or stations, and the time period of which you want to find the delays.
 
 We have used the following packages for the map:
-[react-leaflet](https://react-leaflet.js.org/)
 
-[react-leaflet-heatmap-layer](https://www.npmjs.com/package/react-leaflet-heatmap-layer)
+* [react-leaflet](https://react-leaflet.js.org/)
 
-[react-leaflet-markercluster](https://www.npmjs.com/package/react-leaflet-markercluster)
+* [react-leaflet-heatmap-layer](https://www.npmjs.com/package/react-leaflet-heatmap-layer)
 
-[react-leaflet-control](https://www.npmjs.com/package/react-leaflet-control)
+* [react-leaflet-markercluster](https://www.npmjs.com/package/react-leaflet-markercluster)
+
+* [react-leaflet-control](https://www.npmjs.com/package/react-leaflet-control)
 
 ***
 ### Feed
