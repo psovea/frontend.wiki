@@ -5,8 +5,8 @@
 Given arrays of labels and data displays it in a doughnut chart. The color of the doughnut segments can also be defined by passing an array of colors in array to the color parameter. The labels and data are provided from the parent widget component. Depending on the settings of the widget different data can be provided to the doughnut chart.
 ***
 ### Map
-***
 The map shows a heatmap with the delays of buses, trams and subways. It also shows markers of each station. It's possible to filter on specific transport types or stations, and the time period of which you want to find the delays.
+***
 ### Barchart
 Given labels and data displays it in a barchart.
 ***
