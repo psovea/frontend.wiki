@@ -43,7 +43,8 @@ We have used the following packages for the map:
 
 ***
 ### Feed
-The Feed component shows a live feed of all incoming delays, where the delay is larger than 3 minutes.
+The Feed component shows a live feed of all incoming delays, where the delay is larger than 3 minutes. To do so, the `<Delay/>` components connects to a socket and listens for incoming messages. For the documentation regarding the socket, check [api-backend](https://github.com/psovea/api-backend/).
+
 ***
 ### Table
 There are two tables in our application. We have one table for average delay per stop. The array is sorted on highest to lowest delays for a certain time period. The user can filter on period and district but also on how many of the highest delay the user wants to see. The second table shows average delay per line per stop. It has almost the same setting options as the first table but can also filter on transporttype. 
