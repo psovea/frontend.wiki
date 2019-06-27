@@ -2,6 +2,10 @@
 
 ***
 ### Doughnut chart
+[Doughnut Chart documentation](https://jerairrest.github.io/react-chartjs-2/)
+
+These are the properties we use of the Doughnut chart:
+
 | name | type | description |
 | ---- | ---- | ----------- |
 | `labels` | [string] | The labels of the data, provided by widget | 
@@ -10,6 +14,10 @@
 | `hoverBackgroundColor` | [string] | The colors of the doughnut chart pieces when hovered over. |
 ***
 ### Bar chart
+[Bar Chart documentation](https://jerairrest.github.io/react-chartjs-2/)
+
+These are the properties we use of the Bar chart:
+
 | name | type | description |
 | ---- | ---- | ----------- |
 | `labels` | [string] | The labels of the data, provided by widget | 
