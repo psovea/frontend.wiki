@@ -59,6 +59,7 @@ These are the important properties of the table, for other properties check the 
 | ---- | ---- | ----------- |
 | `headers` | [string] | The descriptions for the columns in the table. | 
 | `order` | [string] | The order in which the data is received. The order should match the headers of the table. |
+| `top` | int | How many elements the table shows. |
 
 
 ***
