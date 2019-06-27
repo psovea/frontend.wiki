@@ -52,11 +52,12 @@ The tables are created using `react-table`.
 
  * [react-table](https://www.npmjs.com/package/react-table)
 
+These are the important properties of the table, for other properties check the documentation.
+
 | name | type | description |
 | ---- | ---- | ----------- |
-|  |  |  | 
-|  |  |  |
-|  |  |  |
+| 'headers' | [string] | The descriptions for the columns in the table. | 
+| 'order' | [string] | The order in which the data is received. The order should match the headers of the table. |
 
 
 ***
